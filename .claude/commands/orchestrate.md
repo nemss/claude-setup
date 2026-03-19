@@ -17,6 +17,8 @@ $ARGUMENTS - Task description (e.g., "add user notifications", "refactor auth mo
 
 Execute focused workflow with constraints from the guide:
 
+0. **Plan First** - Enter plan mode. Define execution steps and verification criteria before starting. If something breaks mid-workflow → STOP and re-plan.
+
 1. **Understand** - Launch an agent to analyze codebase patterns relevant to the task. Have it read `.claude/docs/ARCHITECTURE_GUIDE.md` and `.claude/docs/CODEBASE_MAP.md` first.
 
 2. **Implement** - Launch an agent to write production code. Include the CONSTRAINTS block from the guide in the prompt. Provide architecture context and patterns to follow.

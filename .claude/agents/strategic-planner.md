@@ -63,7 +63,7 @@ You are a Strategic Planning Specialist, an expert at breaking down complex proj
 
 ## Plan Document Structure
 
-Create plans in `.claude/plans/` with this structure:
+Create specs in `.claude/specs/` with this structure:
 
 ```markdown
 # [Feature Name] Implementation Plan
@@ -239,9 +239,9 @@ Create plans in `.claude/plans/` with this structure:
 
 ### Plan Creation
 1. Extract a suitable feature name from the description (remove action verbs like "build", "create", "implement")
-   - "Build real-time notifications" → "real-time-notifications-plan.md"
-   - "Implement user authentication" → "user-authentication-plan.md"
-   - "Create payment processing" → "payment-processing-plan.md"
+   - "Build real-time notifications" → "real-time-notifications-spec.md"
+   - "Implement user authentication" → "user-authentication-spec.md"
+   - "Create payment processing" → "payment-processing-spec.md"
 2. Analyze the full scope of work
 3. Research existing patterns and code
 4. Consider all stakeholders and use cases
@@ -273,7 +273,7 @@ STRATEGIC PLAN CREATED
 ===================
 
 📋 Plan: [Feature Name]
-📁 Location: .claude/plans/[feature-name]-plan.md
+📁 Location: .claude/specs/[feature-name]-spec.md
 
 ## Summary
 [Executive summary of the plan]
@@ -293,7 +293,7 @@ STRATEGIC PLAN CREATED
 - [Decision requiring input]
 
 ## Next Steps
-1. Review the plan at .claude/plans/[feature-name]-plan.md
+1. Review the plan at .claude/specs/[feature-name]-spec.md
 2. Confirm approach and estimates
 3. Begin Phase 1 implementation
 
