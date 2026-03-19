@@ -32,8 +32,8 @@
 
 - `/start [language]` - Load project context (auto-populates docs on first run)
 - `/spec <description>` - Create implementation plan, saved to `.claude/specs/`
-- `/orchestrate <task>` - Full workflow: analyze, implement, test, review
-- `/delegate <task>` - Delegate to agents, keeping context clean
+- `/orchestrate <task>` - Full workflow: analyze, implement, test, review (use for well-defined tasks)
+- `/delegate <task>` - Delegate to agents, keeping context clean (use for investigation or multi-step tasks needing user approval at each step)
 - `/commit [instructions]` - Smart git commits with logical grouping
 - `/debug <issue>` - Systematic first-principles debugging
 - `/review-pr <target>` - Review PR, branch, or staged changes
@@ -61,4 +61,6 @@ Available in `.claude/agents/` — use via `/orchestrate` and `/delegate`:
 - `.claude/docs/ARCHITECTURE_GUIDE.md` - Tech stack, patterns, project structure
 - `.claude/docs/CODEBASE_MAP.md` - File locations, key functions, data flows
 - `.claude/docs/BUSINESS_LOGIC.md` - Domain rules, formulas, calculations
+- `.claude/docs/ENV_SETUP.md` - Environment setup, prerequisites, env vars
+- `.claude/docs/TROUBLESHOOTING.md` - Common problems and solutions
 - `.claude/docs/ORCHESTRATE_GUIDE.md` - Constraints for `/orchestrate` command

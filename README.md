@@ -16,7 +16,7 @@ claude-setup/
 ├── CLAUDE.md                              # Main project guidelines
 └── .claude/
     ├── settings.json                      # Permissions and MCP server config
-    ├── specs/                             # Feature specs created by /spec
+    ├── specs/                             # Feature specs and strategic plans
     ├── agents/                            # 9 specialized AI agents
     │   ├── senior-dev-implementer.md
     │   ├── senior-dev-consultant.md
@@ -36,11 +36,13 @@ claude-setup/
     │   ├── debug.md
     │   ├── review-pr.md
     │   └── docs-update.md
-    └── docs/                              # 5 documentation templates
+    └── docs/                              # 7 documentation templates
         ├── CONVENTIONS.md
         ├── ARCHITECTURE_GUIDE.md
         ├── CODEBASE_MAP.md
         ├── BUSINESS_LOGIC.md
+        ├── ENV_SETUP.md
+        ├── TROUBLESHOOTING.md
         └── ORCHESTRATE_GUIDE.md
 ```
 
@@ -50,8 +52,8 @@ claude-setup/
 |---------|-------------|
 | `/start [language]` | Load project context. On first run, auto-detects your codebase and populates documentation templates. |
 | `/spec <description>` | Create an implementation plan broken into phases, saved to `.claude/specs/`. |
-| `/orchestrate <task>` | Full workflow — analyze, implement, test, and review in one pass. |
-| `/delegate <task>` | Delegate investigation and implementation to agents, keeping main context clean. |
+| `/orchestrate <task>` | Full workflow — analyze, implement, test, and review in one pass. Best for well-defined tasks. |
+| `/delegate <task>` | Delegate to agents with user approval at each step. Best for investigation or multi-step tasks. |
 | `/commit [instructions]` | Smart git commits with logical grouping by domain. Supports filtering (e.g., "exclude tests", "only frontend"). |
 | `/debug <issue>` | First-principles debugging — categorize knowns vs unknowns, trace execution, form and test hypotheses. |
 | `/review-pr <target>` | Review a PR, branch, or staged changes. Outputs categorized findings (MUST FIX / SHOULD FIX / CONSIDER). |
@@ -83,6 +85,8 @@ Located in `.claude/docs/`, these are auto-populated by `/start` and kept curren
 | `ARCHITECTURE_GUIDE.md` | Tech stack, project structure, key patterns, where to put new code |
 | `CODEBASE_MAP.md` | File locations, key functions, data flows, debugging entry points |
 | `BUSINESS_LOGIC.md` | Domain rules, formulas, calculations, process flows, edge cases |
+| `ENV_SETUP.md` | Prerequisites, environment variables, setup steps, common setup issues |
+| `TROUBLESHOOTING.md` | Common problems and solutions — a living document updated as issues are discovered |
 | `ORCHESTRATE_GUIDE.md` | Constraints for the `/orchestrate` command — file size limits, scope rules, red flags |
 
 ## Core Principles
@@ -103,7 +107,7 @@ To adapt this template for your project:
 1. **`CLAUDE.md`** — Fill in project name, description, and tech stack at the top
 2. **Run `/start`** — This analyzes your codebase and populates the documentation templates automatically
 3. **`.claude/docs/`** — Review and refine the auto-generated docs, especially `BUSINESS_LOGIC.md` which requires domain knowledge
-4. **`.claude/settings.json`** — Add permissions and MCP server integrations as needed
+4. **`.claude/settings.json`** — Review default permissions (safe ops allowed, destructive ops denied) and add MCP server integrations as needed
 5. **Agents** — The agents work out of the box; customize their prompts in `.claude/agents/` if needed
 
 ## License

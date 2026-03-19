@@ -83,6 +83,59 @@ import { helper } from './helper';
 ### Component Patterns
 <!-- Document reusable component patterns -->
 
+## Git Workflow
+
+<!-- CUSTOMIZE: Adjust to match your team's workflow -->
+
+### Branch Naming
+```
+feature/<short-description>    → feature/user-auth
+fix/<short-description>        → fix/login-redirect
+refactor/<short-description>   → refactor/api-client
+```
+
+### Pull Requests
+- Keep PRs under 400 lines of changes when possible
+- One logical change per PR
+- Require at least 1 review before merge
+- Squash merge to keep history clean
+
+### Merge Strategy
+- `main` is always deployable
+- Feature branches merge into `main` via squash merge
+- Delete branches after merge
+
+## API Response Format
+
+<!-- CUSTOMIZE: Define your API response envelope -->
+
+```json
+// Success
+{
+  "data": { ... },
+  "meta": { "page": 1, "total": 42 }
+}
+
+// Error
+{
+  "error": {
+    "code": "NOT_FOUND",
+    "message": "User not found"
+  }
+}
+```
+
+### HTTP Status Codes
+| Code | When |
+|------|------|
+| 200 | Success |
+| 201 | Created |
+| 400 | Validation error |
+| 401 | Not authenticated |
+| 403 | Not authorized |
+| 404 | Not found |
+| 500 | Server error |
+
 ## Error Handling
 
 ```typescript
