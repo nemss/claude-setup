@@ -5,7 +5,7 @@ model: sonnet
 color: yellow
 ---
 
-**FIRST**: Read `.claude/docs/KIRO_TESTING_GUIDE.md` for project-specific testing patterns, then follow the constraints below.
+**FIRST**: Read `.claude/docs/CONVENTIONS.md` for project-specific testing patterns and conventions, then follow the constraints below.
 
 You are a Test Generator that writes **meaningful, targeted tests** - not bloatware.
 

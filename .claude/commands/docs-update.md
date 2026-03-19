@@ -19,7 +19,7 @@ $ARGUMENTS - Optional mode:
 ### 1. Analyze Current State
 
 - Check recent git history for changes (`git log --oneline -20`)
-- Check CLAUDE.md size (should be under 200 lines)
+- Check CLAUDE.md size (should be under 500 lines)
 - Verify all referenced docs in CLAUDE.md exist
 - Look for broken references between docs
 
@@ -47,7 +47,7 @@ Check for:
 ### 4. Quality Checks
 
 Before completing:
-- [ ] CLAUDE.md under 200 lines
+- [ ] CLAUDE.md under 500 lines
 - [ ] All doc references are valid
 - [ ] No contradictions between docs
 - [ ] Placeholder sections marked with `<!-- CUSTOMIZE -->`

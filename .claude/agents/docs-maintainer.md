@@ -74,34 +74,32 @@ Update when:
 - Refactoring strategies evolve
 - Technical debt patterns identified
 
-**KIRO_TESTING_GUIDE.md**
+**CONVENTIONS.md**
 Update when:
 - Testing approaches change
-- New test patterns identified
-- Property test conventions evolve
-- Test organization changes
-
-**DEBUG_GUIDE.md**
-Update when:
-- New debugging techniques discovered
-- Common bug patterns identified
-- Debugging tools added
+- New naming/style patterns emerge
 - Error handling strategies evolve
+- New conventions established
 
-**AGENT_GUIDE.md**
+**CODEBASE_MAP.md**
 Update when:
-- New agents added
-- Agent usage patterns change
-- Agent combinations discovered
-- Report standards evolve
+- New files/modules added
+- Key functions change
+- Data flows modified
+- Debugging entry points discovered
 
-**USER_GUIDE.md** (Non-technical, user-facing)
+**BUSINESS_LOGIC.md**
 Update when:
-- New features added to the application
-- UI/UX changes affect user workflows
-- Configuration options change
-- User-facing behavior changes
-Note: This is a NON-TECHNICAL guide for end users of the application, not developers.
+- Domain rules change
+- New formulas/calculations added
+- Process flows modified
+- Edge cases discovered
+
+**ORCHESTRATE_GUIDE.md**
+Update when:
+- Agent constraints change
+- New workflow patterns established
+- Error recovery procedures updated
 
 ## Update Triggers
 
